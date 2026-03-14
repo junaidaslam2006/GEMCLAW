@@ -1,0 +1,9 @@
+websockets
+mss
+pyautogui
+Pillow
+pygame
+python-dotenv
+google-generativeai
+pyperclip
+pystray
